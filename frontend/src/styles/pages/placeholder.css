@@ -1,0 +1,20 @@
+/* Placeholder pages */
+.placeholder-page {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 60vh;
+  text-align: center;
+}
+
+.placeholder-page h1 {
+  font-size: 2rem;
+  color: #1f2937;
+  margin-bottom: 1rem;
+}
+
+.placeholder-page p {
+  color: #6b7280;
+  font-size: 1.1rem;
+}
